@@ -1,0 +1,4844 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "VideoSDKMediaEffects",
+    "printedName": "VideoSDKMediaEffects",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreImage",
+        "printedName": "CoreImage",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreImage.CIFilterBuiltins",
+        "printedName": "CoreImage.CIFilterBuiltins",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Metal",
+        "printedName": "Metal",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MediaEffects",
+        "printedName": "MediaEffects",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "setBackground",
+            "printedName": "setBackground(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.VirtualBackground?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VirtualBackground",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                    "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O13setBackgroundyyAA07VirtualF0OSgYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O13setBackgroundyyAA07VirtualF0OSgYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setFollowFace",
+            "printedName": "setFollowFace(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O13setFollowFaceyySbYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O13setFollowFaceyySbYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setZoom",
+            "printedName": "setZoom(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O7setZoomyySfYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O7setZoomyySfYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLighting",
+            "printedName": "setLighting(_:strength:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "hasDefaultArg": true,
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O11setLighting_8strengthySb_SftYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O11setLighting_8strengthySb_SftYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setFilter",
+            "printedName": "setFilter(_:strength:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Filter?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "hasDefaultArg": true,
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O9setFilter_8strengthyAA0F0OSg_SftYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O9setFilter_8strengthyAA0F0OSg_SftYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setStyle",
+            "printedName": "setStyle(_:strength:levels:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Style?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "hasDefaultArg": true,
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O8setStyle_8strength6levelsyAA0F0OSg_SfSitYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O8setStyle_8strength6levelsyAA0F0OSg_SfSitYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setAudioMix",
+            "printedName": "setAudioMix(_:gain:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any VideoSDKMediaEffects.PCMInput)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PCMInput",
+                    "printedName": "any VideoSDKMediaEffects.PCMInput",
+                    "usr": "s:20VideoSDKMediaEffects8PCMInputP"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.AudioMix?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioMix",
+                    "printedName": "VideoSDKMediaEffects.AudioMix",
+                    "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "hasDefaultArg": true,
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O11setAudioMix_4gainAA8PCMInput_pSgAA0fG0OSg_SftYaAA0dC5ErrorVYKFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O11setAudioMix_4gainAA8PCMInput_pSgAA0fG0OSg_SftYaAA0dC5ErrorVYKFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getEffects",
+            "printedName": "getEffects()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsState",
+                "printedName": "VideoSDKMediaEffects.EffectsState",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O03getC0AA0C5StateVyFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O03getC0AA0C5StateVyFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "on",
+            "printedName": "on(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsListener",
+                "printedName": "VideoSDKMediaEffects.EffectsListener",
+                "usr": "s:20VideoSDKMediaEffects0C8ListenerC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsEventKey",
+                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(τ_0_0) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O2onyAA0C8ListenerCAA0C8EventKeyVyxG_yxScMYcctlFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O2onyAA0C8ListenerCAA0C8EventKeyVyxG_yxScMYcctlFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<E>",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O5resetyyYaFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O5resetyyYaFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "processVideo",
+            "printedName": "processVideo(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CVBuffer",
+                "printedName": "CoreVideo.CVBuffer",
+                "usr": "c:@T@CVBufferRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CVBuffer",
+                "printedName": "CoreVideo.CVBuffer",
+                "usr": "c:@T@CVBufferRef"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O07processA0ySo11CVBufferRefaAFFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O07processA0ySo11CVBufferRefaAFFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "processAudio",
+            "printedName": "processAudio(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AVAudioPCMBuffer",
+                "printedName": "AVFAudio.AVAudioPCMBuffer",
+                "usr": "c:objc(cs)AVAudioPCMBuffer"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O12processAudioyySo16AVAudioPCMBufferCFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O12processAudioyySo16AVAudioPCMBufferCFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects05MediaC0O",
+        "mangledName": "$s20VideoSDKMediaEffects05MediaC0O",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Effect",
+        "printedName": "Effect",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "background",
+            "printedName": "background",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO10backgroundyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO10backgroundyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "followFace",
+            "printedName": "followFace",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO10followFaceyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO10followFaceyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "zoom",
+            "printedName": "zoom",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO4zoomyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO4zoomyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lighting",
+            "printedName": "lighting",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO8lightingyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO8lightingyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "filter",
+            "printedName": "filter",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO6filteryA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO6filteryA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "style",
+            "printedName": "style",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO5styleyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO5styleyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioMix",
+            "printedName": "audioMix",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Effect.Type) -> VideoSDKMediaEffects.Effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Effect.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6EffectO8audioMixyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO8audioMixyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Effect?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20VideoSDKMediaEffects6EffectO8rawValueACSgSS_tcfc",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO8rawValueACSgSS_tcfc",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects6EffectO8rawValueSSvp",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO8rawValueSSvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects6EffectO8rawValueSSvg",
+                "mangledName": "$s20VideoSDKMediaEffects6EffectO8rawValueSSvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[VideoSDKMediaEffects.Effect]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects6EffectO8allCasesSayACGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects6EffectO8allCasesSayACGvpZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Effect]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects6EffectO8allCasesSayACGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects6EffectO8allCasesSayACGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects6EffectO",
+        "mangledName": "$s20VideoSDKMediaEffects6EffectO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Effect]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VirtualBackground",
+        "printedName": "VirtualBackground",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "blur",
+            "printedName": "blur",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.VirtualBackground.Type) -> (Swift.Float) -> VideoSDKMediaEffects.VirtualBackground",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Float) -> VideoSDKMediaEffects.VirtualBackground",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(strength: Swift.Float)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Float",
+                            "printedName": "Swift.Float",
+                            "usr": "s:Sf"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO4bluryACSf_tcACmF",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO4bluryACSf_tcACmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "image",
+            "printedName": "image",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.VirtualBackground.Type) -> (Foundation.URL) -> VideoSDKMediaEffects.VirtualBackground",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.URL) -> VideoSDKMediaEffects.VirtualBackground",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO5imageyAC10Foundation3URLVcACmF",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO5imageyAC10Foundation3URLVcACmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "color",
+            "printedName": "color",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.VirtualBackground.Type) -> (UIKit.UIColor) -> VideoSDKMediaEffects.VirtualBackground",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(UIKit.UIColor) -> VideoSDKMediaEffects.VirtualBackground",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO5coloryACSo7UIColorCcACmF",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO5coloryACSo7UIColorCcACmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO9hashValueSivp",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO9hashValueSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO9hashValueSivg",
+                "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO9hashValueSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO4hash4intoys6HasherVz_tF",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VirtualBackground",
+                "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VirtualBackground",
+                "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO2eeoiySbAC_ACtFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO",
+        "mangledName": "$s20VideoSDKMediaEffects17VirtualBackgroundO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Filter",
+        "printedName": "Filter",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "warm",
+            "printedName": "warm",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Filter.Type) -> VideoSDKMediaEffects.Filter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Filter.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6FilterO4warmyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO4warmyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cool",
+            "printedName": "cool",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Filter.Type) -> VideoSDKMediaEffects.Filter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Filter.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6FilterO4coolyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO4coolyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "mono",
+            "printedName": "mono",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Filter.Type) -> VideoSDKMediaEffects.Filter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Filter.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects6FilterO4monoyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO4monoyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Filter?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20VideoSDKMediaEffects6FilterO8rawValueACSgSS_tcfc",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO8rawValueACSgSS_tcfc",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects6FilterO8rawValueSSvp",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO8rawValueSSvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects6FilterO8rawValueSSvg",
+                "mangledName": "$s20VideoSDKMediaEffects6FilterO8rawValueSSvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[VideoSDKMediaEffects.Filter]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects6FilterO8allCasesSayACGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects6FilterO8allCasesSayACGvpZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Filter]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects6FilterO8allCasesSayACGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects6FilterO8allCasesSayACGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects6FilterO",
+        "mangledName": "$s20VideoSDKMediaEffects6FilterO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Filter]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Style",
+        "printedName": "Style",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "vivid",
+            "printedName": "vivid",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Style.Type) -> VideoSDKMediaEffects.Style",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Style.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Style",
+                        "printedName": "VideoSDKMediaEffects.Style",
+                        "usr": "s:20VideoSDKMediaEffects5StyleO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects5StyleO5vividyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects5StyleO5vividyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "posterize",
+            "printedName": "posterize",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.Style.Type) -> VideoSDKMediaEffects.Style",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.Style.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Style",
+                        "printedName": "VideoSDKMediaEffects.Style",
+                        "usr": "s:20VideoSDKMediaEffects5StyleO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects5StyleO9posterizeyA2CmF",
+            "mangledName": "$s20VideoSDKMediaEffects5StyleO9posterizeyA2CmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Style?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20VideoSDKMediaEffects5StyleO8rawValueACSgSS_tcfc",
+            "mangledName": "$s20VideoSDKMediaEffects5StyleO8rawValueACSgSS_tcfc",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects5StyleO8rawValueSSvp",
+            "mangledName": "$s20VideoSDKMediaEffects5StyleO8rawValueSSvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects5StyleO8rawValueSSvg",
+                "mangledName": "$s20VideoSDKMediaEffects5StyleO8rawValueSSvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[VideoSDKMediaEffects.Style]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects5StyleO8allCasesSayACGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects5StyleO8allCasesSayACGvpZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Style]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Style",
+                        "printedName": "VideoSDKMediaEffects.Style",
+                        "usr": "s:20VideoSDKMediaEffects5StyleO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects5StyleO8allCasesSayACGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects5StyleO8allCasesSayACGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects5StyleO",
+        "mangledName": "$s20VideoSDKMediaEffects5StyleO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VideoSDKMediaEffects.Style]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Style",
+                        "printedName": "VideoSDKMediaEffects.Style",
+                        "usr": "s:20VideoSDKMediaEffects5StyleO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AudioMix",
+        "printedName": "AudioMix",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "file",
+            "printedName": "file",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.AudioMix.Type) -> (Foundation.URL, Swift.Bool) -> VideoSDKMediaEffects.AudioMix",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.URL, Swift.Bool) -> VideoSDKMediaEffects.AudioMix",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioMix",
+                        "printedName": "VideoSDKMediaEffects.AudioMix",
+                        "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Foundation.URL, loop: Swift.Bool)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "URL",
+                            "printedName": "Foundation.URL",
+                            "usr": "s:10Foundation3URLV"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Bool",
+                            "printedName": "Swift.Bool",
+                            "usr": "s:Sb"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.AudioMix.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioMix",
+                        "printedName": "VideoSDKMediaEffects.AudioMix",
+                        "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects8AudioMixO4fileyAC10Foundation3URLV_SbtcACmF",
+            "mangledName": "$s20VideoSDKMediaEffects8AudioMixO4fileyAC10Foundation3URLV_SbtcACmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pcm",
+            "printedName": "pcm",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VideoSDKMediaEffects.AudioMix.Type) -> (Swift.Double, Swift.Int) -> VideoSDKMediaEffects.AudioMix",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double, Swift.Int) -> VideoSDKMediaEffects.AudioMix",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioMix",
+                        "printedName": "VideoSDKMediaEffects.AudioMix",
+                        "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(sampleRate: Swift.Double, channels: Swift.Int)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Double",
+                            "printedName": "Swift.Double",
+                            "usr": "s:Sd"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VideoSDKMediaEffects.AudioMix.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioMix",
+                        "printedName": "VideoSDKMediaEffects.AudioMix",
+                        "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:20VideoSDKMediaEffects8AudioMixO3pcmyACSd_SitcACmF",
+            "mangledName": "$s20VideoSDKMediaEffects8AudioMixO3pcmyACSd_SitcACmF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects8AudioMixO9hashValueSivp",
+            "mangledName": "$s20VideoSDKMediaEffects8AudioMixO9hashValueSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects8AudioMixO9hashValueSivg",
+                "mangledName": "$s20VideoSDKMediaEffects8AudioMixO9hashValueSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects8AudioMixO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20VideoSDKMediaEffects8AudioMixO4hash4intoys6HasherVz_tF",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioMix",
+                "printedName": "VideoSDKMediaEffects.AudioMix",
+                "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AudioMix",
+                "printedName": "VideoSDKMediaEffects.AudioMix",
+                "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects8AudioMixO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s20VideoSDKMediaEffects8AudioMixO2eeoiySbAC_ACtFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects8AudioMixO",
+        "mangledName": "$s20VideoSDKMediaEffects8AudioMixO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EffectsState",
+        "printedName": "EffectsState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "background",
+            "printedName": "background",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.VirtualBackground?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VirtualBackground",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                    "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV10backgroundAA17VirtualBackgroundOSgvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV10backgroundAA17VirtualBackgroundOSgvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VideoSDKMediaEffects.VirtualBackground?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VirtualBackground",
+                        "printedName": "VideoSDKMediaEffects.VirtualBackground",
+                        "usr": "s:20VideoSDKMediaEffects17VirtualBackgroundO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV10backgroundAA17VirtualBackgroundOSgvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV10backgroundAA17VirtualBackgroundOSgvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "followFace",
+            "printedName": "followFace",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV10followFaceSbvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV10followFaceSbvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV10followFaceSbvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV10followFaceSbvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "zoom",
+            "printedName": "zoom",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV4zoomSfvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV4zoomSfvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV4zoomSfvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV4zoomSfvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lighting",
+            "printedName": "lighting",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV8lightingSbvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV8lightingSbvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV8lightingSbvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV8lightingSbvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lightingStrength",
+            "printedName": "lightingStrength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV16lightingStrengthSfvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV16lightingStrengthSfvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV16lightingStrengthSfvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV16lightingStrengthSfvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "filter",
+            "printedName": "filter",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Filter?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Filter",
+                    "printedName": "VideoSDKMediaEffects.Filter",
+                    "usr": "s:20VideoSDKMediaEffects6FilterO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV6filterAA6FilterOSgvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV6filterAA6FilterOSgvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VideoSDKMediaEffects.Filter?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Filter",
+                        "printedName": "VideoSDKMediaEffects.Filter",
+                        "usr": "s:20VideoSDKMediaEffects6FilterO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV6filterAA6FilterOSgvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV6filterAA6FilterOSgvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "filterStrength",
+            "printedName": "filterStrength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV14filterStrengthSfvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV14filterStrengthSfvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV14filterStrengthSfvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV14filterStrengthSfvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "style",
+            "printedName": "style",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.Style?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Style",
+                    "printedName": "VideoSDKMediaEffects.Style",
+                    "usr": "s:20VideoSDKMediaEffects5StyleO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV5styleAA5StyleOSgvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV5styleAA5StyleOSgvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VideoSDKMediaEffects.Style?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Style",
+                        "printedName": "VideoSDKMediaEffects.Style",
+                        "usr": "s:20VideoSDKMediaEffects5StyleO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV5styleAA5StyleOSgvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV5styleAA5StyleOSgvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "styleStrength",
+            "printedName": "styleStrength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV13styleStrengthSfvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV13styleStrengthSfvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV13styleStrengthSfvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV13styleStrengthSfvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "styleLevels",
+            "printedName": "styleLevels",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV11styleLevelsSivp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV11styleLevelsSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV11styleLevelsSivg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV11styleLevelsSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioMix",
+            "printedName": "audioMix",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VideoSDKMediaEffects.AudioMix?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AudioMix",
+                    "printedName": "VideoSDKMediaEffects.AudioMix",
+                    "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV8audioMixAA05AudioF0OSgvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV8audioMixAA05AudioF0OSgvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VideoSDKMediaEffects.AudioMix?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AudioMix",
+                        "printedName": "VideoSDKMediaEffects.AudioMix",
+                        "usr": "s:20VideoSDKMediaEffects8AudioMixO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV8audioMixAA05AudioF0OSgvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV8audioMixAA05AudioF0OSgvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "audioMixGain",
+            "printedName": "audioMixGain",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV12audioMixGainSfvp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV12audioMixGainSfvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV12audioMixGainSfvg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV12audioMixGainSfvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV9hashValueSivp",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV9hashValueSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV9hashValueSivg",
+                "mangledName": "$s20VideoSDKMediaEffects0C5StateV9hashValueSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV4hash4intoys6HasherVz_tF",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsState",
+                "printedName": "VideoSDKMediaEffects.EffectsState",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsState",
+                "printedName": "VideoSDKMediaEffects.EffectsState",
+                "usr": "s:20VideoSDKMediaEffects0C5StateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects0C5StateV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s20VideoSDKMediaEffects0C5StateV2eeoiySbAC_ACtFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:20VideoSDKMediaEffects0C5StateV",
+        "mangledName": "$s20VideoSDKMediaEffects0C5StateV",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EffectsEventKey",
+        "printedName": "EffectsEventKey",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV9hashValueSivp",
+            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV9hashValueSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV9hashValueSivg",
+                "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV9hashValueSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "genericSig": "<τ_0_0>",
+                "sugared_genericSig": "<Event>",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV4hash4intoys6HasherVz_tF",
+            "moduleName": "VideoSDKMediaEffects",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Event>",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsEventKey",
+                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsEventKey",
+                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV2eeoiySbACyxG_AEtFZ",
+            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV2eeoiySbACyxG_AEtFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<Event>",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:20VideoSDKMediaEffects0C8EventKeyV",
+        "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV",
+        "moduleName": "VideoSDKMediaEffects",
+        "genericSig": "<τ_0_0>",
+        "sugared_genericSig": "<Event>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EffectsEvent",
+        "printedName": "EffectsEvent",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "Error",
+            "printedName": "Error",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "effect",
+                "printedName": "effect",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Effect",
+                    "printedName": "VideoSDKMediaEffects.Effect",
+                    "usr": "s:20VideoSDKMediaEffects6EffectO"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV6effectAA6EffectOvp",
+                "mangledName": "$s20VideoSDKMediaEffects0C5EventO5ErrorV6effectAA6EffectOvp",
+                "moduleName": "VideoSDKMediaEffects",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Effect",
+                        "printedName": "VideoSDKMediaEffects.Effect",
+                        "usr": "s:20VideoSDKMediaEffects6EffectO"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV6effectAA6EffectOvg",
+                    "mangledName": "$s20VideoSDKMediaEffects0C5EventO5ErrorV6effectAA6EffectOvg",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "error",
+                "printedName": "error",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MediaEffectsError",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV5errorAA05MediacE0Vvp",
+                "mangledName": "$s20VideoSDKMediaEffects0C5EventO5ErrorV5errorAA05MediacE0Vvp",
+                "moduleName": "VideoSDKMediaEffects",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MediaEffectsError",
+                        "printedName": "VideoSDKMediaEffects.MediaEffectsError",
+                        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV5errorAA05MediacE0Vvg",
+                    "mangledName": "$s20VideoSDKMediaEffects0C5EventO5ErrorV5errorAA05MediacE0Vvg",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV",
+            "mangledName": "$s20VideoSDKMediaEffects0C5EventO5ErrorV",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EffectsEventKey",
+                "printedName": "VideoSDKMediaEffects.EffectsEventKey<VideoSDKMediaEffects.EffectsEvent.Error>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
+                    "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
+                  }
+                ],
+                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvpZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EffectsEventKey",
+                    "printedName": "VideoSDKMediaEffects.EffectsEventKey<VideoSDKMediaEffects.EffectsEvent.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
+                        "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
+                      }
+                    ],
+                    "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:20VideoSDKMediaEffects0C5EventO",
+        "mangledName": "$s20VideoSDKMediaEffects0C5EventO",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MediaEffectsError",
+        "printedName": "MediaEffectsError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Code",
+                "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4codeAC4CodeVvp",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4codeAC4CodeVvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4codeAC4CodeVvg",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4codeAC4CodeVvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV7messageSSvp",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV7messageSSvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV7messageSSvg",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV7messageSSvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isRetriable",
+            "printedName": "isRetriable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV11isRetriableSbvp",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV11isRetriableSbvp",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV11isRetriableSbvg",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV11isRetriableSbvg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(code:message:isRetriable:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MediaEffectsError",
+                "printedName": "VideoSDKMediaEffects.MediaEffectsError",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Code",
+                "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4code7message11isRetriableA2C4CodeV_SSSbtcfc",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4code7message11isRetriableA2C4CodeV_SSSbtcfc",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "Code",
+            "printedName": "Code",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "rawValue",
+                "printedName": "rawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueSSvp",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueSSvp",
+                "moduleName": "VideoSDKMediaEffects",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueSSvg",
+                    "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueSSvg",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(rawValue:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueAESS_tcfc",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV8rawValueAESS_tcfc",
+                "moduleName": "VideoSDKMediaEffects",
+                "declAttributes": [
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Var",
+                "name": "unsupported",
+                "printedName": "unsupported",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV11unsupportedAEvpZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV11unsupportedAEvpZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV11unsupportedAEvgZ",
+                    "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV11unsupportedAEvgZ",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "imageLoadFailed",
+                "printedName": "imageLoadFailed",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15imageLoadFailedAEvpZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15imageLoadFailedAEvpZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15imageLoadFailedAEvgZ",
+                    "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15imageLoadFailedAEvgZ",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "audioLoadFailed",
+                "printedName": "audioLoadFailed",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15audioLoadFailedAEvpZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15audioLoadFailedAEvpZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15audioLoadFailedAEvgZ",
+                    "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV15audioLoadFailedAEvgZ",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "invalidValue",
+                "printedName": "invalidValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV12invalidValueAEvpZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV12invalidValueAEvpZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "VideoSDKMediaEffects.MediaEffectsError.Code",
+                        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV12invalidValueAEvgZ",
+                    "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV12invalidValueAEvgZ",
+                    "moduleName": "VideoSDKMediaEffects",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4CodeV",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4CodeV",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "RawRepresentable",
+                "printedName": "RawRepresentable",
+                "children": [
+                  {
+                    "kind": "TypeWitness",
+                    "name": "RawValue",
+                    "printedName": "RawValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:SY",
+                "mangledName": "$sSY"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV9hashValueSivp",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV9hashValueSivp",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV9hashValueSivg",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV9hashValueSivg",
+                "moduleName": "VideoSDKMediaEffects",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV4hash4intoys6HasherVz_tF",
+            "moduleName": "VideoSDKMediaEffects",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "MediaEffectsError",
+                "printedName": "VideoSDKMediaEffects.MediaEffectsError",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "MediaEffectsError",
+                "printedName": "VideoSDKMediaEffects.MediaEffectsError",
+                "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV2eeoiySbAC_ACtFZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:20VideoSDKMediaEffects05MediaC5ErrorV",
+        "mangledName": "$s20VideoSDKMediaEffects05MediaC5ErrorV",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EffectsListener",
+        "printedName": "EffectsListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "remove",
+            "printedName": "remove()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects0C8ListenerC6removeyyF",
+            "mangledName": "$s20VideoSDKMediaEffects0C8ListenerC6removeyyF",
+            "moduleName": "VideoSDKMediaEffects",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:20VideoSDKMediaEffects0C8ListenerC",
+        "mangledName": "$s20VideoSDKMediaEffects0C8ListenerC",
+        "moduleName": "VideoSDKMediaEffects",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PCMInput",
+        "printedName": "PCMInput",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "push",
+            "printedName": "push(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AVAudioPCMBuffer",
+                "printedName": "AVFAudio.AVAudioPCMBuffer",
+                "usr": "c:objc(cs)AVAudioPCMBuffer"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects8PCMInputP4pushyySo16AVAudioPCMBufferCF",
+            "mangledName": "$s20VideoSDKMediaEffects8PCMInputP4pushyySo16AVAudioPCMBufferCF",
+            "moduleName": "VideoSDKMediaEffects",
+            "genericSig": "<τ_0_0 where τ_0_0 : VideoSDKMediaEffects.PCMInput>",
+            "sugared_genericSig": "<Self where Self : VideoSDKMediaEffects.PCMInput>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "flush",
+            "printedName": "flush()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:20VideoSDKMediaEffects8PCMInputP5flushyyF",
+            "mangledName": "$s20VideoSDKMediaEffects8PCMInputP5flushyyF",
+            "moduleName": "VideoSDKMediaEffects",
+            "genericSig": "<τ_0_0 where τ_0_0 : VideoSDKMediaEffects.PCMInput>",
+            "sugared_genericSig": "<Self where Self : VideoSDKMediaEffects.PCMInput>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:20VideoSDKMediaEffects8PCMInputP",
+        "mangledName": "$s20VideoSDKMediaEffects8PCMInputP",
+        "moduleName": "VideoSDKMediaEffects",
+        "genericSig": "<τ_0_0 : AnyObject, τ_0_0 : Swift.Sendable>",
+        "sugared_genericSig": "<Self : AnyObject, Self : Swift.Sendable>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 402,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4036,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 8162,
+      "length": 35,
+      "value": "\"live.videosdk.effects.mix-decoder\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8284,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8314,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 8798,
+      "length": 43,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 8820,
+      "length": 2,
+      "value": "\" is not a local file\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 8978,
+      "length": 77,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9003,
+      "length": 5,
+      "value": "\" could not be opened: \""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9054,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9138,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9163,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9281,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9333,
+      "length": 41,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9358,
+      "length": 5,
+      "value": "\" holds no audio\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9504,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9746,
+      "length": 78,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9771,
+      "length": 5,
+      "value": "\" could not be decoded: \""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "StringLiteral",
+      "offset": 9823,
+      "length": 4,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12123,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12150,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "BooleanLiteral",
+      "offset": 600,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "Dictionary",
+      "offset": 731,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "BooleanLiteral",
+      "offset": 818,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 901,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "StringLiteral",
+      "offset": 1111,
+      "length": 28,
+      "value": "\"live.videosdk.effects.face\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2778,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2784,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2930,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Engine.swift",
+      "kind": "Dictionary",
+      "offset": 575,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3901,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4506,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5261,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5278,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6668,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "kind": "FloatLiteral",
+      "offset": 2650,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "kind": "FloatLiteral",
+      "offset": 2669,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2687,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "FloatLiteral",
+      "offset": 1251,
+      "length": 3,
+      "value": "0.6"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2334,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2604,
+      "length": 6,
+      "value": "48000"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2628,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2935,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3030,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3123,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3237,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3432,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3608,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3724,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3934,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "StringLiteral",
+      "offset": 4773,
+      "length": 7,
+      "value": "\"error\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5532,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "StringLiteral",
+      "offset": 6153,
+      "length": 13,
+      "value": "\"UNSUPPORTED\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "StringLiteral",
+      "offset": 6327,
+      "length": 19,
+      "value": "\"IMAGE_LOAD_FAILED\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "StringLiteral",
+      "offset": 6545,
+      "length": 19,
+      "value": "\"AUDIO_LOAD_FAILED\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "kind": "StringLiteral",
+      "offset": 6705,
+      "length": 15,
+      "value": "\"INVALID_VALUE\""
+    }
+  ]
+}

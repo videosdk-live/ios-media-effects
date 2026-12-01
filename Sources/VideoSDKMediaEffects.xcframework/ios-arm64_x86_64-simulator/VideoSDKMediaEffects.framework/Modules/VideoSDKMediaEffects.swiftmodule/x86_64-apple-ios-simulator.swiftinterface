@@ -1,0 +1,185 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name VideoSDKMediaEffects
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import AVFoundation
+import CoreImage.CIFilterBuiltins
+import CoreGraphics
+import CoreImage
+import CoreVideo
+import Foundation
+import Metal
+import Swift
+import UIKit
+import Vision
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum MediaEffects {
+  public static func setBackground(_ background: VideoSDKMediaEffects::VirtualBackground?) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  public static func setFollowFace(_ enabled: Swift::Bool) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  public static func setZoom(_ factor: Swift::Float) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  public static func setLighting(_ enabled: Swift::Bool, strength: Swift::Float = 1) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  public static func setFilter(_ filter: VideoSDKMediaEffects::Filter?, strength: Swift::Float = 1) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  public static func setStyle(_ style: VideoSDKMediaEffects::Style?, strength: Swift::Float = 1, levels: Swift::Int = 5) async throws(VideoSDKMediaEffects::MediaEffectsError)
+  @discardableResult
+  public static func setAudioMix(_ mix: VideoSDKMediaEffects::AudioMix?, gain: Swift::Float = 1) async throws(VideoSDKMediaEffects::MediaEffectsError) -> (any VideoSDKMediaEffects::PCMInput)?
+  public static func getEffects() -> VideoSDKMediaEffects::EffectsState
+  @discardableResult
+  public static func on<E>(_ key: VideoSDKMediaEffects::EffectsEventKey<E>, _ handler: @escaping @_Concurrency::MainActor (E) -> Swift::Void) -> VideoSDKMediaEffects::EffectsListener
+  public static func reset() async
+  public static func processVideo(_ frame: CoreVideo::CVPixelBuffer) -> CoreVideo::CVPixelBuffer
+  public static func processAudio(_ buffer: AVFAudio::AVAudioPCMBuffer)
+}
+public enum Effect : Swift::String, Swift::Hashable, Swift::Sendable, Swift::CaseIterable {
+  case background
+  case followFace
+  case zoom
+  case lighting
+  case filter
+  case style
+  case audioMix
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [VideoSDKMediaEffects::Effect]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [VideoSDKMediaEffects::Effect] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum VirtualBackground : Swift::Hashable, Swift::Sendable {
+  case blur(strength: Swift::Float = 0.6)
+  case image(Foundation::URL)
+  case color(UIKit::UIColor)
+  public static func == (a: VideoSDKMediaEffects::VirtualBackground, b: VideoSDKMediaEffects::VirtualBackground) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public enum Filter : Swift::String, Swift::Hashable, Swift::Sendable, Swift::CaseIterable {
+  case warm
+  case cool
+  case mono
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [VideoSDKMediaEffects::Filter]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [VideoSDKMediaEffects::Filter] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum Style : Swift::String, Swift::Hashable, Swift::Sendable, Swift::CaseIterable {
+  case vivid
+  case posterize
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [VideoSDKMediaEffects::Style]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [VideoSDKMediaEffects::Style] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum AudioMix : Swift::Hashable, Swift::Sendable {
+  case file(Foundation::URL, loop: Swift::Bool = false)
+  case pcm(sampleRate: Swift::Double = 48_000, channels: Swift::Int = 1)
+  public static func == (a: VideoSDKMediaEffects::AudioMix, b: VideoSDKMediaEffects::AudioMix) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public struct EffectsState : Swift::Hashable, Swift::Sendable {
+  public var background: VideoSDKMediaEffects::VirtualBackground? {
+    get
+  }
+  public var followFace: Swift::Bool {
+    get
+  }
+  public var zoom: Swift::Float {
+    get
+  }
+  public var lighting: Swift::Bool {
+    get
+  }
+  public var lightingStrength: Swift::Float {
+    get
+  }
+  public var filter: VideoSDKMediaEffects::Filter? {
+    get
+  }
+  public var filterStrength: Swift::Float {
+    get
+  }
+  public var style: VideoSDKMediaEffects::Style? {
+    get
+  }
+  public var styleStrength: Swift::Float {
+    get
+  }
+  public var styleLevels: Swift::Int {
+    get
+  }
+  public var audioMix: VideoSDKMediaEffects::AudioMix? {
+    get
+  }
+  public var audioMixGain: Swift::Float {
+    get
+  }
+  public static func == (a: VideoSDKMediaEffects::EffectsState, b: VideoSDKMediaEffects::EffectsState) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public struct EffectsEventKey<Event> : Swift::Hashable, Swift::Sendable {
+  public static func == (a: VideoSDKMediaEffects::EffectsEventKey<Event>, b: VideoSDKMediaEffects::EffectsEventKey<Event>) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+public enum EffectsEvent {
+  public struct Error : Swift::Sendable {
+    public let effect: VideoSDKMediaEffects::Effect
+    public let error: VideoSDKMediaEffects::MediaEffectsError
+  }
+  public static let error: VideoSDKMediaEffects::EffectsEventKey<VideoSDKMediaEffects::EffectsEvent.VideoSDKMediaEffects::Error>
+}
+public struct MediaEffectsError : Swift::Error, Swift::Hashable, Swift::Sendable {
+  public let code: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
+  public let message: Swift::String
+  public let isRetriable: Swift::Bool
+  public init(code: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code, message: Swift::String, isRetriable: Swift::Bool = false)
+  public struct Code : Swift::RawRepresentable, Swift::Hashable, Swift::Sendable {
+    public let rawValue: Swift::String
+    public init(rawValue: Swift::String)
+    public static let unsupported: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
+    public static let imageLoadFailed: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
+    public static let audioLoadFailed: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
+    public static let invalidValue: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
+    public typealias RawValue = Swift::String
+  }
+  public static func == (a: VideoSDKMediaEffects::MediaEffectsError, b: VideoSDKMediaEffects::MediaEffectsError) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers final public class EffectsListener : Swift::Sendable {
+  final public func remove()
+  @objc deinit
+}
+public protocol PCMInput : AnyObject, Swift::Sendable {
+  func push(_ buffer: AVFAudio::AVAudioPCMBuffer)
+  func flush()
+}
+extension VideoSDKMediaEffects::Effect : Swift::RawRepresentable {}
+extension VideoSDKMediaEffects::Filter : Swift::RawRepresentable {}
+extension VideoSDKMediaEffects::Style : Swift::RawRepresentable {}
