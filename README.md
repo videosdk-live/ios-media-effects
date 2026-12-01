@@ -52,7 +52,7 @@ try await MediaEffects.setAudioMix(nil)
 try await VideoSDK.me.setAudioProcessor(.microphone, nil)
 ```
 
-Both processors stay set across camera switches, the camera or mic going off and on, and calls. Your self-view shows the processed camera frames, in the pre-join preview too. With no effect on, `processVideo` returns the frame untouched and `processAudio` returns at once.
+Both processors stay set across camera switches, the camera or mic going off and on, and calls. The others in the call see the effects; on `VideoSDKRTC` 5.0.0-beta.1 your own self-view still shows the raw camera. With no effect on, `processVideo` returns the frame untouched and `processAudio` returns at once.
 
 ## Use
 
