@@ -62,6 +62,13 @@
       },
       {
         "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -71,6 +78,13 @@
         "kind": "Import",
         "name": "AVFoundation",
         "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "VideoSDKMediaEffects"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "VideoSDKMediaEffects"
       },
@@ -374,9 +388,9 @@
             "funcSelfKind": "NonMutating"
           },
           {
-            "kind": "Function",
-            "name": "getEffects",
-            "printedName": "getEffects()",
+            "kind": "Var",
+            "name": "effects",
+            "printedName": "effects",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -385,72 +399,178 @@
                 "usr": "s:20VideoSDKMediaEffects0C5StateV"
               }
             ],
-            "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects05MediaC0O03getC0AA0C5StateVyFZ",
-            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O03getC0AA0C5StateVyFZ",
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O7effectsAA0C5StateVvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O7effectsAA0C5StateVvpZ",
             "moduleName": "VideoSDKMediaEffects",
             "static": true,
             "declAttributes": [
               "AccessControl",
               "RawDocComment"
             ],
-            "funcSelfKind": "NonMutating"
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EffectsState",
+                    "printedName": "VideoSDKMediaEffects.EffectsState",
+                    "usr": "s:20VideoSDKMediaEffects0C5StateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC0O7effectsAA0C5StateVvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC0O7effectsAA0C5StateVvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
           },
           {
-            "kind": "Function",
-            "name": "on",
-            "printedName": "on(_:_:)",
+            "kind": "Var",
+            "name": "effectsPublisher",
+            "printedName": "effectsPublisher",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "EffectsListener",
-                "printedName": "VideoSDKMediaEffects.EffectsListener",
-                "usr": "s:20VideoSDKMediaEffects0C8ListenerC"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "EffectsEventKey",
-                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
+                "name": "AnyPublisher",
+                "printedName": "Combine.AnyPublisher<VideoSDKMediaEffects.EffectsState, Swift.Never>",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(τ_0_0) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
+                    "name": "EffectsState",
+                    "printedName": "VideoSDKMediaEffects.EffectsState",
+                    "usr": "s:20VideoSDKMediaEffects0C5StateV"
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
                   }
-                ]
+                ],
+                "usr": "s:7Combine12AnyPublisherV"
               }
             ],
-            "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects05MediaC0O2onyAA0C8ListenerCAA0C8EventKeyVyxG_yxScMYcctlFZ",
-            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O2onyAA0C8ListenerCAA0C8EventKeyVyxG_yxScMYcctlFZ",
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O16effectsPublisher7Combine03AnyF0VyAA0C5StateVs5NeverOGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O16effectsPublisher7Combine03AnyF0VyAA0C5StateVs5NeverOGvpZ",
             "moduleName": "VideoSDKMediaEffects",
-            "genericSig": "<τ_0_0>",
-            "sugared_genericSig": "<E>",
             "static": true,
             "declAttributes": [
               "AccessControl",
-              "DiscardableResult",
               "RawDocComment"
             ],
-            "funcSelfKind": "NonMutating"
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyPublisher",
+                    "printedName": "Combine.AnyPublisher<VideoSDKMediaEffects.EffectsState, Swift.Never>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EffectsState",
+                        "printedName": "VideoSDKMediaEffects.EffectsState",
+                        "usr": "s:20VideoSDKMediaEffects0C5StateV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Never",
+                        "printedName": "Swift.Never",
+                        "usr": "s:s5NeverO"
+                      }
+                    ],
+                    "usr": "s:7Combine12AnyPublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC0O16effectsPublisher7Combine03AnyF0VyAA0C5StateVs5NeverOGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC0O16effectsPublisher7Combine03AnyF0VyAA0C5StateVs5NeverOGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errors",
+            "printedName": "errors",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AnyPublisher",
+                "printedName": "Combine.AnyPublisher<VideoSDKMediaEffects.EffectsEvent.Error, Swift.Never>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
+                    "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ],
+                "usr": "s:7Combine12AnyPublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O6errors7Combine12AnyPublisherVyAA0C5EventO5ErrorVs5NeverOGvpZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O6errors7Combine12AnyPublisherVyAA0C5EventO5ErrorVs5NeverOGvpZ",
+            "moduleName": "VideoSDKMediaEffects",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyPublisher",
+                    "printedName": "Combine.AnyPublisher<VideoSDKMediaEffects.EffectsEvent.Error, Swift.Never>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
+                        "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Never",
+                        "printedName": "Swift.Never",
+                        "usr": "s:s5NeverO"
+                      }
+                    ],
+                    "usr": "s:7Combine12AnyPublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:20VideoSDKMediaEffects05MediaC0O6errors7Combine12AnyPublisherVyAA0C5EventO5ErrorVs5NeverOGvgZ",
+                "mangledName": "$s20VideoSDKMediaEffects05MediaC0O6errors7Combine12AnyPublisherVyAA0C5EventO5ErrorVs5NeverOGvgZ",
+                "moduleName": "VideoSDKMediaEffects",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
           },
           {
             "kind": "Function",
@@ -481,9 +601,8 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "CVBuffer",
-                "printedName": "CoreVideo.CVBuffer",
-                "usr": "c:@T@CVBufferRef"
+                "name": "Void",
+                "printedName": "()"
               },
               {
                 "kind": "TypeNominal",
@@ -493,8 +612,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects05MediaC0O07processA0ySo11CVBufferRefaAFFZ",
-            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O07processA0ySo11CVBufferRefaAFFZ",
+            "usr": "s:20VideoSDKMediaEffects05MediaC0O07processA0yySo11CVBufferRefaFZ",
+            "mangledName": "$s20VideoSDKMediaEffects05MediaC0O07processA0yySo11CVBufferRefaFZ",
             "moduleName": "VideoSDKMediaEffects",
             "static": true,
             "declAttributes": [
@@ -3185,183 +3304,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "EffectsEventKey",
-        "printedName": "EffectsEventKey",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "hashValue",
-            "printedName": "hashValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV9hashValueSivp",
-            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV9hashValueSivp",
-            "moduleName": "VideoSDKMediaEffects",
-            "implicit": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV9hashValueSivg",
-                "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV9hashValueSivg",
-                "moduleName": "VideoSDKMediaEffects",
-                "genericSig": "<τ_0_0>",
-                "sugared_genericSig": "<Event>",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "hash",
-            "printedName": "hash(into:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Hasher",
-                "printedName": "Swift.Hasher",
-                "paramValueOwnership": "InOut",
-                "usr": "s:s6HasherV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV4hash4intoys6HasherVz_tF",
-            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV4hash4intoys6HasherVz_tF",
-            "moduleName": "VideoSDKMediaEffects",
-            "genericSig": "<τ_0_0>",
-            "sugared_genericSig": "<Event>",
-            "implicit": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "==",
-            "printedName": "==(_:_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "EffectsEventKey",
-                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "EffectsEventKey",
-                "printedName": "VideoSDKMediaEffects.EffectsEventKey<τ_0_0>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects0C8EventKeyV2eeoiySbACyxG_AEtFZ",
-            "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV2eeoiySbACyxG_AEtFZ",
-            "moduleName": "VideoSDKMediaEffects",
-            "genericSig": "<τ_0_0>",
-            "sugared_genericSig": "<Event>",
-            "static": true,
-            "implicit": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Struct",
-        "usr": "s:20VideoSDKMediaEffects0C8EventKeyV",
-        "mangledName": "$s20VideoSDKMediaEffects0C8EventKeyV",
-        "moduleName": "VideoSDKMediaEffects",
-        "genericSig": "<τ_0_0>",
-        "sugared_genericSig": "<Event>",
-        "declAttributes": [
-          "AccessControl",
-          "RawDocComment"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "EffectsEvent",
         "printedName": "EffectsEvent",
         "children": [
@@ -3497,70 +3439,6 @@
                 "printedName": "SendableMetatype",
                 "usr": "s:s16SendableMetatypeP",
                 "mangledName": "$ss16SendableMetatypeP"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "error",
-            "printedName": "error",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "EffectsEventKey",
-                "printedName": "VideoSDKMediaEffects.EffectsEventKey<VideoSDKMediaEffects.EffectsEvent.Error>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Error",
-                    "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
-                    "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
-                  }
-                ],
-                "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvpZ",
-            "mangledName": "$s20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvpZ",
-            "moduleName": "VideoSDKMediaEffects",
-            "static": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "EffectsEventKey",
-                    "printedName": "VideoSDKMediaEffects.EffectsEventKey<VideoSDKMediaEffects.EffectsEvent.Error>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Error",
-                        "printedName": "VideoSDKMediaEffects.EffectsEvent.Error",
-                        "usr": "s:20VideoSDKMediaEffects0C5EventO5ErrorV"
-                      }
-                    ],
-                    "usr": "s:20VideoSDKMediaEffects0C8EventKeyV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvgZ",
-                "mangledName": "$s20VideoSDKMediaEffects0C5EventO5errorAA0cD3KeyVyAC5ErrorVGvgZ",
-                "moduleName": "VideoSDKMediaEffects",
-                "static": true,
-                "implicit": true,
-                "accessorKind": "get"
               }
             ]
           }
@@ -4276,75 +4154,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "EffectsListener",
-        "printedName": "EffectsListener",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "remove",
-            "printedName": "remove()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:20VideoSDKMediaEffects0C8ListenerC6removeyyF",
-            "mangledName": "$s20VideoSDKMediaEffects0C8ListenerC6removeyyF",
-            "moduleName": "VideoSDKMediaEffects",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:20VideoSDKMediaEffects0C8ListenerC",
-        "mangledName": "$s20VideoSDKMediaEffects0C8ListenerC",
-        "moduleName": "VideoSDKMediaEffects",
-        "declAttributes": [
-          "Final",
-          "AccessControl",
-          "RawDocComment"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "PCMInput",
         "printedName": "PCMInput",
         "children": [
@@ -4449,394 +4258,394 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
       "offset": 402,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "BooleanLiteral",
       "offset": 4036,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 8162,
+      "offset": 8998,
       "length": 35,
       "value": "\"live.videosdk.effects.mix-decoder\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "BooleanLiteral",
-      "offset": 8284,
+      "offset": 9120,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "BooleanLiteral",
-      "offset": 8314,
+      "offset": 9150,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 8798,
+      "offset": 9634,
       "length": 43,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 8820,
+      "offset": 9656,
       "length": 2,
       "value": "\" is not a local file\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 8978,
+      "offset": 9814,
       "length": 77,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9003,
+      "offset": 9839,
       "length": 5,
       "value": "\" could not be opened: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9054,
+      "offset": 9890,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9138,
+      "offset": 9974,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9163,
+      "offset": 9999,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9281,
+      "offset": 10117,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9333,
+      "offset": 10169,
       "length": 41,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9358,
+      "offset": 10194,
       "length": 5,
       "value": "\" holds no audio\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 9504,
+      "offset": 10340,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9746,
+      "offset": 10586,
       "length": 78,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9771,
+      "offset": 10611,
       "length": 5,
       "value": "\" could not be decoded: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "StringLiteral",
-      "offset": 9823,
+      "offset": 10663,
       "length": 4,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 12123,
+      "offset": 12963,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/AudioMixer.swift",
       "kind": "IntegerLiteral",
-      "offset": 12150,
+      "offset": 12990,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "BooleanLiteral",
       "offset": 600,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "Dictionary",
       "offset": 731,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "BooleanLiteral",
       "offset": 818,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "IntegerLiteral",
       "offset": 901,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "StringLiteral",
       "offset": 1111,
       "length": 28,
       "value": "\"live.videosdk.effects.face\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 2778,
+      "offset": 4568,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 2784,
+      "offset": 4574,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 2930,
+      "offset": 4720,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Engine.swift",
-      "kind": "Dictionary",
-      "offset": 575,
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "StringLiteral",
+      "offset": 5625,
+      "length": 59,
+      "value": "\"person segmentation failed: \""
+    },
+    {
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/CameraEffects.swift",
+      "kind": "StringLiteral",
+      "offset": 5683,
       "length": 3,
-      "value": "[]"
+      "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3901,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
       "kind": "IntegerLiteral",
       "offset": 4506,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 5261,
+      "offset": 5111,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 5278,
+      "offset": 5866,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5883,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/MediaEffects.swift",
       "kind": "IntegerLiteral",
-      "offset": 6668,
+      "offset": 7051,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Rules.swift",
       "kind": "FloatLiteral",
-      "offset": 2650,
+      "offset": 2809,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Rules.swift",
       "kind": "FloatLiteral",
-      "offset": 2669,
+      "offset": 2828,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Rules.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Rules.swift",
       "kind": "IntegerLiteral",
-      "offset": 2687,
+      "offset": 2846,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "FloatLiteral",
-      "offset": 1251,
+      "offset": 1247,
       "length": 3,
       "value": "0.6"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "BooleanLiteral",
-      "offset": 2334,
+      "offset": 2330,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 2604,
+      "offset": 2600,
       "length": 6,
       "value": "48000"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 2628,
+      "offset": 2624,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "BooleanLiteral",
-      "offset": 2935,
+      "offset": 3003,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3030,
+      "offset": 3098,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "BooleanLiteral",
-      "offset": 3123,
+      "offset": 3191,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3237,
+      "offset": 3305,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3432,
+      "offset": 3500,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3608,
+      "offset": 3676,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3724,
+      "offset": 3792,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "IntegerLiteral",
-      "offset": 3934,
+      "offset": 4002,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
-      "kind": "StringLiteral",
-      "offset": 4773,
-      "length": 7,
-      "value": "\"error\""
-    },
-    {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "BooleanLiteral",
-      "offset": 5532,
+      "offset": 5257,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "StringLiteral",
-      "offset": 6153,
+      "offset": 5878,
       "length": 13,
       "value": "\"UNSUPPORTED\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "StringLiteral",
-      "offset": 6327,
+      "offset": 6052,
       "length": 19,
       "value": "\"IMAGE_LOAD_FAILED\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "StringLiteral",
-      "offset": 6545,
+      "offset": 6221,
       "length": 19,
       "value": "\"AUDIO_LOAD_FAILED\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/-Users-user-RUST\/af3d38bc-c5ab-418d-9f3f-67923e2f66da\/scratchpad\/fx-xcf\/src\/Sources\/VideoSDKMediaEffects\/Types.swift",
+      "filePath": "\/Users\/user\/RUST\/ios-media-effects\/Sources\/VideoSDKMediaEffects\/Types.swift",
       "kind": "StringLiteral",
-      "offset": 6705,
+      "offset": 6381,
       "length": 15,
       "value": "\"INVALID_VALUE\""
     }

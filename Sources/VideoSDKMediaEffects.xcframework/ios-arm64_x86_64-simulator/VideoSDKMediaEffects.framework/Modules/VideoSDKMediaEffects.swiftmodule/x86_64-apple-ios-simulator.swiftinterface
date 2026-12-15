@@ -4,6 +4,7 @@
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import AVFoundation
 import CoreImage.CIFilterBuiltins
+import Combine
 import CoreGraphics
 import CoreImage
 import CoreVideo
@@ -24,11 +25,17 @@ public enum MediaEffects {
   public static func setStyle(_ style: VideoSDKMediaEffects::Style?, strength: Swift::Float = 1, levels: Swift::Int = 5) async throws(VideoSDKMediaEffects::MediaEffectsError)
   @discardableResult
   public static func setAudioMix(_ mix: VideoSDKMediaEffects::AudioMix?, gain: Swift::Float = 1) async throws(VideoSDKMediaEffects::MediaEffectsError) -> (any VideoSDKMediaEffects::PCMInput)?
-  public static func getEffects() -> VideoSDKMediaEffects::EffectsState
-  @discardableResult
-  public static func on<E>(_ key: VideoSDKMediaEffects::EffectsEventKey<E>, _ handler: @escaping @_Concurrency::MainActor (E) -> Swift::Void) -> VideoSDKMediaEffects::EffectsListener
+  public static var effects: VideoSDKMediaEffects::EffectsState {
+    get
+  }
+  public static var effectsPublisher: Combine::AnyPublisher<VideoSDKMediaEffects::EffectsState, Swift::Never> {
+    get
+  }
+  public static var errors: Combine::AnyPublisher<VideoSDKMediaEffects::EffectsEvent.VideoSDKMediaEffects::Error, Swift::Never> {
+    get
+  }
   public static func reset() async
-  public static func processVideo(_ frame: CoreVideo::CVPixelBuffer) -> CoreVideo::CVPixelBuffer
+  public static func processVideo(_ frame: CoreVideo::CVPixelBuffer)
   public static func processAudio(_ buffer: AVFAudio::AVAudioPCMBuffer)
 }
 public enum Effect : Swift::String, Swift::Hashable, Swift::Sendable, Swift::CaseIterable {
@@ -138,19 +145,11 @@ public struct EffectsState : Swift::Hashable, Swift::Sendable {
     get
   }
 }
-public struct EffectsEventKey<Event> : Swift::Hashable, Swift::Sendable {
-  public static func == (a: VideoSDKMediaEffects::EffectsEventKey<Event>, b: VideoSDKMediaEffects::EffectsEventKey<Event>) -> Swift::Bool
-  public func hash(into hasher: inout Swift::Hasher)
-  public var hashValue: Swift::Int {
-    get
-  }
-}
 public enum EffectsEvent {
   public struct Error : Swift::Sendable {
     public let effect: VideoSDKMediaEffects::Effect
     public let error: VideoSDKMediaEffects::MediaEffectsError
   }
-  public static let error: VideoSDKMediaEffects::EffectsEventKey<VideoSDKMediaEffects::EffectsEvent.VideoSDKMediaEffects::Error>
 }
 public struct MediaEffectsError : Swift::Error, Swift::Hashable, Swift::Sendable {
   public let code: VideoSDKMediaEffects::MediaEffectsError.VideoSDKMediaEffects::Code
@@ -171,10 +170,6 @@ public struct MediaEffectsError : Swift::Error, Swift::Hashable, Swift::Sendable
   public var hashValue: Swift::Int {
     get
   }
-}
-@_hasMissingDesignatedInitializers final public class EffectsListener : Swift::Sendable {
-  final public func remove()
-  @objc deinit
 }
 public protocol PCMInput : AnyObject, Swift::Sendable {
   func push(_ buffer: AVFAudio::AVAudioPCMBuffer)
