@@ -11,17 +11,19 @@ The package takes frames in and gives frames back. It imports only Apple framewo
 
 ## Install
 
-Swift Package Manager. In Xcode: **File > Add Package Dependencies…**, enter `https://github.com/videosdk-live/ios-media-effects.git` and pick the exact version `1.0.0-beta.2`. It does not bring in `VideoSDKRTC`; add the SDK as you already do.
+Swift Package Manager. In Xcode: **File > Add Package Dependencies…**, enter `https://github.com/videosdk-live/ios-media-effects.git` and pick the exact version `1.0.0-beta.3`. It does not bring in `VideoSDKRTC`; add the SDK as you already do.
 
 In a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/videosdk-live/ios-media-effects.git", exact: "1.0.0-beta.2")
+.package(url: "https://github.com/videosdk-live/ios-media-effects.git", exact: "1.0.0-beta.3")
 // target dependency:
 .product(name: "VideoSDKMediaEffects", package: "ios-media-effects")
 ```
 
 ## Connect it to the SDK
+
+A React Native or Flutter app needs none of this: the VideoSDK SDK there wires the package itself.
 
 One processor object hands the camera's frames and the mic's 10 ms buffers to the package:
 
